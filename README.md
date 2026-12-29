@@ -52,10 +52,11 @@ For the demonstration, start `npm run api`, connect the phone to the computer's 
 
 ## Functionality log
 
-The times below are the presenter segments supplied for the video. Individual feature start times and the leader's timestamps still need to be confirmed from the final recording.
+Times below refer to presentation segments. Individual feature start times within each segment can be confirmed from the final recording.
 
 | Functionality | Shown at (segment) | Presented by |
 | --- | --- | --- |
+| Introduction | 00:03–00:27 | Dexter Kent G. Alberca (Group Leader) |
 | Home | 00:28–05:14.55 | Ray Charles Pagaregan |
 | Class schedule | 00:28–05:14.55 | Ray Charles Pagaregan |
 | Class management | 00:28–05:14.55 | Ray Charles Pagaregan |
@@ -65,10 +66,10 @@ The times below are the presenter segments supplied for the video. Individual fe
 | Statistics | 05:15–10:03 | Shane Harold Santua |
 | Settings | 05:15–10:03 | Shane Harold Santua |
 | Timetable export | 05:15–10:03 | Shane Harold Santua |
-| Backend connection and REST API demo | 05:15–10:03 | Shane Harold Santua |
-| Introduction | Timestamp not provided | Dexter Kent G. Alberca (Group Leader) |
-| Presentation coordination | Timestamp not provided | Dexter Kent G. Alberca (Group Leader) |
-| Closing | Timestamp not provided | Dexter Kent G. Alberca (Group Leader) |
+| Source code presentation | 10:04–21:00 | Dexter Kent G. Alberca (Group Leader) |
+| Backend and REST API explanation | 10:04–21:00 | Dexter Kent G. Alberca (Group Leader) |
+| Closing | 21:00 | Dexter Kent G. Alberca (Group Leader) |
+
 ## Project structure
 
 - `src/app` contains Expo Router routes.
