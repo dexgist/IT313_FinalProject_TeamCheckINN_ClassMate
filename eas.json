@@ -1,0 +1,18 @@
+{
+  "build": {
+    "android-preview": {
+      "distribution": "internal",
+      "env": {
+        "CLASSMATE_ALLOW_LAN_HTTP": "1"
+      },
+      "android": {
+        "buildType": "apk"
+      }
+    },
+    "preview": {
+      "ios": {
+        "simulator": true
+      }
+    }
+  }
+}
